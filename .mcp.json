@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "emailclient": {
+      "type": "http",
+      "url": "https://emailclient-mcp.alliancetek.org/mcp"
+    }
+  }
+}
